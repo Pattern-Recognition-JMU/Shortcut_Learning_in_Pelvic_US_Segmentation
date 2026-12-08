@@ -1,0 +1,55 @@
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+.env
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Raw research data and generated datasets
+data/
+Dataset*/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+swin_data/
+swin_results/
+
+# Large model binaries
+*.pth
+*.pt
+*.ckpt
+model_checkpoints*/
+
+# Local archives
+*.tar
+*.tar.gz
+*.zip
+
+# Local scratch and backup files
+*.tmp
+*.bak
+*.swp
+
+# Local Slurm output, logs, and diagnostics
+logs/
+*.log
+*.out
+*.err
+slurm-*
+nnunet_eval/
+final_analysis/
+archives/
+*.orig

@@ -1,0 +1,28 @@
+# Store text files with Linux-compatible LF line endings
+* text=auto eol=lf
+
+# Source code, documentation, configuration, and logs
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.out text eol=lf
+*.err text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.npy binary
+*.npz binary
+*.nii binary
+*.gz binary
+*.pth binary
+*.pt binary
+*.ckpt binary

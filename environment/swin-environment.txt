@@ -1,0 +1,12 @@
+=== Python ===
+Python 3.11.15
+
+=== PyTorch / CUDA / MONAI ===
+Python: 3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]
+PyTorch: 2.5.1+cu121
+Torch CUDA version: 12.1
+CUDA available: False
+MONAI: 1.6.0
+NumPy: 2.4.4
+Matplotlib: 3.11.0
+Pillow: 12.2.0

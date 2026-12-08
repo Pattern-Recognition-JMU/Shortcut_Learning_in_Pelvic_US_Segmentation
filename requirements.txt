@@ -1,0 +1,11 @@
+# PyTorch 2.5.1 with CUDA 12.1 is installed separately; see README.md.
+
+numpy==2.4.4
+Pillow==12.2.0
+matplotlib==3.11.0
+scipy==1.17.1
+pandas==3.0.4
+scikit-learn==1.9.0
+nibabel==5.4.2
+monai==1.6.0
+nnunetv2==2.8.0

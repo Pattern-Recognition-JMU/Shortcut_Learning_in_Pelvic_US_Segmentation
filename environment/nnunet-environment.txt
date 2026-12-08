@@ -1,0 +1,10 @@
+nnU-Net experiment environment
+
+Python: 3.11.15
+PyTorch: 2.5.1+cu121
+PyTorch CUDA build: 12.1
+nnU-Net: 2.8.0
+NumPy: 2.4.4
+
+See README.md for setup instructions and requirements-nnunet-full.txt
+for the recorded package versions.

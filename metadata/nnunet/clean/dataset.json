@@ -1,0 +1,15 @@
+{
+    "channel_names": {
+        "0": "R",
+        "1": "G",
+        "2": "B"
+    },
+    "labels": {
+        "background": 0,
+        "Anus": 1,
+        "Rectum": 2,
+        "Uterus": 3
+    },
+    "numTraining": 11342,
+    "file_ending": ".png"
+}
